@@ -140,7 +140,33 @@ http://localhost/UserManagement/_actions/populate.php
 
 > All seeded users have the password: **`password`**
 
-### 6. Run the Project
+### 6. Test Accounts
+
+You can manually insert these test accounts into your `users` table in phpMyAdmin, or run the SQL below:
+
+```sql
+-- Test Manager Account
+INSERT INTO users (name, email, phone, address, password, role_id, photo, suspended, created_at) 
+VALUES ('Alice Manager', 'alice@gmail.com', '0912345678', 'Yangon, Myanmar', '7110eda4d09e062aa5e4a390b0a572ac0d2c0220', 2, NULL, 0, NOW());
+
+-- Test Admin Account
+INSERT INTO users (name, email, phone, address, password, role_id, photo, suspended, created_at) 
+VALUES ('Bob Admin', 'bob@gmail.com', '0987654321', 'Mandalay, Myanmar', '0d107d09f5bbe40cade3de5c71e9e9b7', 3, NULL, 0, NOW());
+
+-- Test User Account
+INSERT INTO users (name, email, phone, address, password, role_id, photo, suspended, created_at) 
+VALUES ('John Doe', 'johndoe@gmail.com', '0901234567', 'Naypyidaw, Myanmar', '6da9cb430a1bb235a908581d57e99e4d', 1, NULL, 0, NOW());
+```
+
+**Login Credentials**:
+
+| Role | Email | Password |
+|------|-------|----------|
+| Manager | alice@gmail.com | alicepass |
+| Admin | bob@gmail.com | bobpass |
+| User | johndoe@gmail.com | johndoepass |
+
+### 7. Run the Project
 
 Open your browser and navigate to:
 

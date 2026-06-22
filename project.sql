@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Jun 22, 2026 at 07:27 AM
+-- Generation Time: Jun 22, 2026 at 03:27 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -67,21 +67,9 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `name`, `email`, `phone`, `address`, `password`, `role_id`, `photo`, `suspended`, `created_at`, `updated_at`) VALUES
-(1, 'Alice', 'alice@gmail.com', '123456', 'Yangon', 'password', 3, NULL, 0, '2026-02-13 18:59:22', NULL),
-(2, 'Hudson Yost I', 'dennis.konopelski@gmail.com', '+1-443-492-4876', '2468 Vivian Manors\nEast Davinhaven, ME 80533-9103', '5f4dcc3b5aa765d61d8327deb882cf99', 2, NULL, 0, '2026-02-17 22:29:20', NULL),
-(3, 'Bessie Corwin', 'antonina20@breitenberg.com', '318.833.7672', '3008 Bettie Ford\nEast Hermanstad, MD 53107-7817', '5f4dcc3b5aa765d61d8327deb882cf99', 3, NULL, 0, '2026-02-17 22:29:20', NULL),
-(4, 'Prof. Reinhold Balistreri Sr.', 'grant.batz@gmail.com', '(380) 710-6217', '66596 Hobart Divide Suite 764\nEast Mathew, WI 27691', '5f4dcc3b5aa765d61d8327deb882cf99', 3, NULL, 0, '2026-02-17 22:29:20', NULL),
-(5, 'Durward Pouros', 'nathanial.eichmann@king.biz', '405.594.0446', '366 Hartmann Hill\nEbertbury, MO 39902-7882', '5f4dcc3b5aa765d61d8327deb882cf99', 3, NULL, 0, '2026-02-17 22:29:20', NULL),
-(6, 'Quinten Romaguera', 'felicity06@goodwin.org', '1-254-841-5461', '698 Waelchi Lakes\nHendersonmouth, ND 31670-8295', '5f4dcc3b5aa765d61d8327deb882cf99', 2, NULL, 0, '2026-02-17 22:29:20', NULL),
-(7, 'Dr. Marjolaine Bauch', 'fritz35@ullrich.com', '940.771.1359', '45380 Nicolas Junction Apt. 998\nNicolebury, TX 74744-7126', '5f4dcc3b5aa765d61d8327deb882cf99', 1, NULL, 0, '2026-02-17 22:29:20', NULL),
-(8, 'Tanner Johnston DDS', 'jammie84@kuhic.org', '1-520-521-8126', '97437 Amie Dale\nLebsackshire, MI 64226-6722', '5f4dcc3b5aa765d61d8327deb882cf99', 1, NULL, 0, '2026-02-17 22:29:20', NULL),
-(9, 'Friedrich Pollich', 'cronin.karlie@yahoo.com', '+1.484.470.6764', '331 Angela Tunnel Suite 994\nElmoside, KY 32600', '5f4dcc3b5aa765d61d8327deb882cf99', 1, NULL, 0, '2026-02-17 22:29:20', NULL),
-(10, 'Meda Padberg', 'ibaumbach@hotmail.com', '469-880-0807', '94790 Marley Glens\nJulieton, NC 99558', '5f4dcc3b5aa765d61d8327deb882cf99', 1, NULL, 0, '2026-02-17 22:29:20', NULL),
-(11, 'Rita Stracke', 'evalyn.haag@zulauf.com', '(256) 340-7947', '9800 Brady Oval Apt. 829\nNew Ebbaton, OK 78529-9831', '5f4dcc3b5aa765d61d8327deb882cf99', 1, NULL, 0, '2026-02-17 22:29:20', NULL),
-(12, 'Nyan Htet Min', 'nyanhtetmin3@gmail.com', '09447490586', 'South Okkalapa , Yangon', '2dba1a3e9ba184abb891b645c9319f40', 1, 'download.jpg', 0, '2026-02-18 13:18:46', NULL),
-(13, 'Min Win Mhan Hein', 'minwin@gmail.com', '0973146487', 'Anigar,Yankin', '3b51c79a7f111d2be9d347ac9bfe3abd', 1, 'images (2).jpg', 0, '2026-02-18 13:26:33', NULL),
-(14, 'Bob', 'bob@gmail.com', '09762417658', 'Yangon', '60f9241d46d3ed6b018da9c854615959', 3, NULL, 0, '2026-02-20 02:02:02', NULL),
-(15, 'Nyan htet Min', 'nyanhtetmin3@gmail.com', '09447490586', 'Yangon', 'ea18c18691ed877962441124307d0835', 3, 'download.jpg', 0, '2026-06-22 10:10:22', NULL);
+(1, 'Alice Manager', 'alice@gmail.com', '0912345678', 'Yangon, Myanmar', '7110eda4d09e062aa5e4a390b0a572ac0d2c0220', 2, NULL, 0, '2026-06-22 19:48:40', NULL),
+(2, 'Bob Admin', 'bob@gmail.com', '0987654321', 'Mandalay, Myanmar', '0d107d09f5bbe40cade3de5c71e9e9b7', 3, NULL, 0, '2026-06-22 19:50:01', NULL),
+(3, 'John Doe', 'johndoe@gmail.com', '0901234567', 'Naypyidaw, Myanmar', '6da9cb430a1bb235a908581d57e99e4d', 1, NULL, 0, '2026-06-22 19:51:38', NULL);
 
 --
 -- Indexes for dumped tables
@@ -113,7 +101,7 @@ ALTER TABLE `roles`
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
