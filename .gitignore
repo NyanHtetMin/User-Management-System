@@ -1,0 +1,7 @@
+/vendor/
+/_actions/photos/*.jpg
+/_actions/photos/*.png
+/_actions/photos/*.jpeg
+.env
+.DS_Store
+Thumbs.db

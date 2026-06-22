@@ -1,0 +1,19 @@
+{
+    "name": "nyan/user-management",
+    "description": "php test",
+    "autoload": {
+        "psr-4": {
+             "Libs\\": "_classes/Libs/",
+            "Helpers\\": "_classes/Helpers/"
+        }
+    },
+    "authors": [
+        {
+            "name": "nyan",
+            "email": "nyanhtetmin3@gmail.com"
+        }
+    ],
+    "require": {
+        "fakerphp/faker": "^1.24"
+    }
+}
